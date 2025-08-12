@@ -1,0 +1,317 @@
+/* 1320 1140 1080 1024 991 768 576 480 460 420 360 320 */
+
+@media screen and (max-width: 1140px) {
+    .left-column p {
+        font-size: 14px;
+    }
+
+    .img1 img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .footer {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .info-box {
+        padding: 0 15px;
+    }
+
+}
+
+@media screen and (max-width: 1080px) {
+    .left-column p {
+        font-size: 12px;
+    }
+
+    .img1 img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 1024px) {
+    .info-box {
+        align-items: stretch;
+        height: auto;
+        width: 100%;
+    }
+
+    .right-column .left-column {
+        max-width: 100%;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .img1 img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .footer {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+}
+
+@media screen and (max-width:991px) {
+
+    .left-column {
+        width: 100%;
+        max-width: 700px;
+        font-size: 12px;
+    }
+
+    .left-column h2,
+    .right-column h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:920px) {
+    .info-box {
+        gap: 16px;
+        padding: 0 10px;
+        width: 100%;
+    }
+
+    .left-column,
+    .right-column {
+        padding: 20px 10px;
+    }
+
+    .right-column {
+        padding-bottom: 40px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .footer {
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 836px) {
+    .info-box {
+        flex-direction: column;
+        gap: 16px;
+        padding: 0 15px;
+
+    }
+
+    .left-column,
+    .right-column {
+        padding: 20px 15px;
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .right-column {
+        padding-bottom: 40px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width:719px) {
+    .header__nav-list_item-link {
+        font-size: 15px;
+    }
+
+    .header__nav-list {
+        gap: 20px;
+    }
+
+    .header__nav {
+        gap: 50px;
+    }
+
+    .footer img {
+        width: 220px;
+        height: 100px;
+    }
+
+}
+
+@media screen and (max-width:659px) {
+    .header__nav-list_item-link {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width:599px) {
+    .header__nav-list_item-link {
+        font-size: 13px;
+    }
+
+
+    .header__nav {
+        gap: 40px;
+    }
+}
+
+@media screen and (max-width:589px) {
+    .footer-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-info a {
+        font-size: 22px;
+    }
+
+    .section {
+        margin-top: 20px;
+    }
+
+    .img1 {
+        margin-top: 20px;
+    }
+
+    .footer {
+        padding: 15px 15px;
+    }
+}
+
+@media screen and (max-width:539px) {
+    .header__nav-list_item-link {
+        font-size: 12px;
+    }
+
+    .header__nav-logo img {
+        height: 120px;
+        width: 100px;
+    }
+
+    .header__nav-logo {
+        margin-top: 30px;
+    }
+}
+
+@media screen and (max-width:524px) {
+    .footer img {
+        height: 80px;
+        width: 180px;
+    }
+
+    .footer {
+        gap: 60px;
+    }
+}
+
+
+
+@media (max-width: 489px) {
+    .header__nav-list {
+        gap: 15px;
+    }
+
+    .header__nav-list_item-link {
+        font-size: 10px;
+    }
+
+    /* .header__nav-logo img {
+        height: 120px;
+        width: 100px;
+    } */
+
+    /* .footer-info p {
+        font-size: 14px;
+    }
+
+    .footer-info a {
+        font-size: 18px;
+    } */
+}
+
+@media screen and (max-width:430px) {
+
+    .left-column h2,
+    .right-column h2 {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width:420px) {
+    .footer-info a {
+        font-size: 12px;
+    }
+
+    .right-column p {
+        font-size: 14px;
+    }
+
+    .header__nav {
+        gap: 25px;
+    }
+
+    .footer img {
+        height: 65px;
+        width: 140px;
+    }
+
+    .footer-info p {
+        font-size: 10px;
+    }
+
+    .header__nav-list {
+        gap: 10px;
+    }
+
+    .header__nav-list_item-link {
+        font-size: 8px;
+    }
+
+    .header__nav-logo img {
+        height: 100px;
+        width: 80px;
+    }
+
+    .right-column a {
+        font-size: 14px;
+    }
+
+
+}
+
+@media screen and (max-width:375px) {
+
+    .left-column h2,
+    .right-column h2 {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width:320px) {
+    .header__nav-list {
+        gap: 10px;
+    }
+
+    .header__nav-list_item-link {
+        font-size: 8px;
+    }
+
+}
